@@ -1,1 +1,2 @@
-document.body.style.border = "5px solid red";
+var { borderColor } = await browser.storage.local.get("borderColor");
+
