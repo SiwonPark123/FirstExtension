@@ -16,10 +16,14 @@
             }
         }
     },
+    "action": {
+        "default_title": "Borderify",
+        "default_popup": "popup/choose_color.html"
+    },
     "content_scripts": [
         {
             "matches": [
-                "*://*.mozilla.org/*"
+                "*://*/*"
             ],
             "js": [
                 "borderify.js"
